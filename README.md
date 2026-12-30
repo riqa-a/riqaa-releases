@@ -20,37 +20,37 @@ Discover digital products developed and published by RIQAA.XYZ.
 
 Desktop and mobile applications.
 
-[Explore Software →](software/)
+[Explore Software →](software/README.md)
 
 ### Games
 
 Computer, mobile, and browser games.
 
-[Explore Games →](games/)
+[Explore Games →](games/README.md)
 
 ### Web Applications
 
 Web-based applications and online services.
 
-[Explore Web Applications →](web-apps/)
+[Explore Web Applications →](web-apps/README.md)
 
 ### Tools & Utilities
 
 Scripts, automation, developer tools, and utilities.
 
-[Explore Tools →](tools/)
+[Explore Tools →](tools/README.md)
 
 ### Libraries & Components
 
 Reusable libraries, SDKs, plugins, and components.
 
-[Explore Libraries →](libraries/)
+[Explore Libraries →](libraries/README.md)
 
 ### Other Projects
 
 Additional digital products and experimental projects.
 
-[Explore Other Projects →](other/)
+[Explore Other Projects →](other/README.md)
 
 ---
 
@@ -58,13 +58,15 @@ Additional digital products and experimental projects.
 
 | Product | Category | Platforms | Status |
 |---|---|---|---|
-| PhiTone · φ | Software | Windows, Android, Web | Preparing release |
+| [PhiTone · φ](https://github.com/riqa-a/phitone) | [Software](software/README.md) | Windows 10/11, Android | [Released · v2.4.0](https://github.com/riqa-a/phitone/releases/latest) |
 
 ---
 
 ## Official Downloads
 
-Every product has its own documentation and release page.
+This repository is a public catalog of released products. Each product has its own documentation and release page. Development source code and work-in-progress files are not stored here.
+
+See [Publishing guidelines](PUBLISHING.md) for the release structure and checklist.
 
 Depending on the product, you can find:
 
